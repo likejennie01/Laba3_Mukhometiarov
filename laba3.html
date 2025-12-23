@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивная таблица и слайдер</title>
+    <link rel="stylesheet" href="style/reset.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Интерактивная таблица персонажей фильмов</h1>
+        
+        <!-- Форма для добавления данных -->
+        <div class="form-container">
+            <h2>➕ Добавить нового персонажа</h2>
+            <form id="character-form">
+                <div class="form-group">
+                    <label for="character">🎭 Персонаж</label>
+                    <input type="text" id="character" name="character" placeholder="Введите имя персонажа">
+                    <div class="error-message" id="character-error">Поле "Персонаж" обязательно для заполнения</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="actor">🌟 Актёр</label>
+                    <input type="text" id="actor" name="actor" placeholder="Введите имя актёра">
+                    <div class="error-message" id="actor-error">Поле "Актёр" обязательно для заполнения</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="role">🎪 Роль</label>
+                    <input type="text" id="role" name="role" placeholder="Введите роль персонажа">
+                    <div class="error-message" id="role-error">Поле "Роль" обязательно для заполнения</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="note">📝 Примечание</label>
+                    <input type="text" id="note" name="note" placeholder="Введите примечание">
+                    <div class="error-message" id="note-error">Поле "Примечание" обязательно для заполнения</div>
+                </div>
+                
+                <button type="submit">📥 Добавить в таблицу</button>
+            </form>
+        </div>
+        
+        <!-- Таблица с данными -->
+        <div class="table-container">
+            <h2>📊 Таблица персонажей</h2>
+            <table id="characters-table">
+                <thead>
+                    <tr>
+                        <th>🎭 Персонаж</th>
+                        <th>🌟 Актёр</th>
+                        <th>🎪 Роль</th>
+                        <th>📝 Примечание</th>
+                        <th>⚡ Действие</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Данные будут добавляться динамически -->
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Слайдер -->
+        <div class="slider-section">
+            <h2>🎞️ Галерея фильмов</h2>
+            <div class="slider-container">
+                <div class="slider" id="slider">
+                    <!-- Слайд 1 -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="img/zel.jpg" alt="Зелёная миля" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Зелёная миля</h3>
+                                <p>Драма о надзирателе и его необычном заключённом с целительными способностями. Трогательная история о человечности и чудесах.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Слайд 2 - Замените src на путь к вашему изображению -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="img/for.jpg" alt="Форрест Гамп" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Форрест Гамп</h3>
+                                <p>История простого человека, который невольно влияет на ключевые события в истории США. Жизнь - как коробка шоколадных конфет.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Слайд 3 - Замените src на путь к вашему изображению -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="img/pob.jpg" alt="Побег из Шоушенка" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Побег из Шоушенка</h3>
+                                <p>Два заключённых заводят дружбу, находя утешение и искупление через простые поступки. Надежда - лучшая из вещей.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Слайд 4 - Замените src на путь к вашему изображению -->
+                    <div class="slide">
+                        <div class="slide-content">
+                            <img src="img/sh.jpg" alt="Список Шиндлера" class="slide-image">
+                            <div class="slide-overlay">
+                                <h3>Список Шиндлера</h3>
+                                <p>История немецкого промышленника, спасшего жизни более тысячи польских евреев во время Холокоста. Кто спасает одну жизнь, спасает весь мир.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prev-btn">‹</button>
+                    <button class="slider-btn" id="next-btn">›</button>
+                </div>
+                
+                <div class="slide-indicators" id="indicators">
+                    <!-- Индикаторы будут добавляться динамически -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
